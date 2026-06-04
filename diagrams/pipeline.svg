@@ -1,0 +1,250 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="1520" viewBox="0 0 920 1520" font-family="'Segoe UI', system-ui, -apple-system, sans-serif">
+  <defs>
+    <marker id="arr" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#64748B"/>
+    </marker>
+    <marker id="arr-fb" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#EA580C"/>
+    </marker>
+    <marker id="arr-nogo" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#DC2626"/>
+    </marker>
+    <marker id="arr-ok" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#16A34A"/>
+    </marker>
+    <filter id="sh" x="-4%" y="-4%" width="108%" height="108%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="920" height="1520" fill="#F1F5F9"/>
+
+  <!-- Title -->
+  <text x="460" y="30" text-anchor="middle" font-size="17" font-weight="700" fill="#0F172A">Système Multi-Agents — Pipeline &amp; Interactions</text>
+  <text x="460" y="48" text-anchor="middle" font-size="10" fill="#64748B">Node.js · Angular · Jest · OWASP</text>
+
+  <!-- ============================================================ -->
+  <!-- ORCHESTRATOR BACKGROUND PANEL                                -->
+  <!-- ============================================================ -->
+  <rect x="620" y="62" width="88" height="1155" rx="8" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="5,3"/>
+  <text transform="rotate(-90,664,645)" x="664" y="618" text-anchor="middle" font-size="10" font-weight="700" fill="#64748B" letter-spacing="2">ORCHESTRATEUR</text>
+  <text transform="rotate(-90,664,645)" x="664" y="632" text-anchor="middle" font-size="8" fill="#94A3B8">routing · état · boucles · erreurs</text>
+
+  <!-- Connecting dots from nodes to orchestrator -->
+  <line x1="590" y1="87"   x2="620" y2="87"   stroke="#CBD5E1" stroke-width="1" stroke-dasharray="3,2"/>
+  <line x1="590" y1="204"  x2="620" y2="204"  stroke="#CBD5E1" stroke-width="1" stroke-dasharray="3,2"/>
+  <line x1="590" y1="321"  x2="620" y2="321"  stroke="#CBD5E1" stroke-width="1" stroke-dasharray="3,2"/>
+  <line x1="590" y1="438"  x2="620" y2="438"  stroke="#CBD5E1" stroke-width="1" stroke-dasharray="3,2"/>
+  <line x1="590" y1="555"  x2="620" y2="555"  stroke="#CBD5E1" stroke-width="1" stroke-dasharray="3,2"/>
+  <line x1="590" y1="672"  x2="620" y2="672"  stroke="#CBD5E1" stroke-width="1" stroke-dasharray="3,2"/>
+  <line x1="590" y1="789"  x2="620" y2="789"  stroke="#CBD5E1" stroke-width="1" stroke-dasharray="3,2"/>
+  <line x1="590" y1="906"  x2="620" y2="906"  stroke="#CBD5E1" stroke-width="1" stroke-dasharray="3,2"/>
+  <line x1="590" y1="1010" x2="620" y2="1010" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="3,2"/>
+  <line x1="590" y1="1110" x2="620" y2="1110" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="3,2"/>
+  <line x1="590" y1="1217" x2="620" y2="1217" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="3,2"/>
+
+  <!-- ============================================================ -->
+  <!-- MAIN PIPELINE NODES (center x=452, width=270, height=54)     -->
+  <!-- y_centers: 87, 204, 321, 438, 555, 672, 789, 906, 1010,     -->
+  <!--            1110, 1217                                         -->
+  <!-- ============================================================ -->
+
+  <!-- NODE 1 · HUMAN (input) ────────────────────── y=87 -->
+  <rect x="317" y="60" width="273" height="54" rx="27" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5" filter="url(#sh)"/>
+  <text x="453" y="84" text-anchor="middle" font-size="14" font-weight="700" fill="#1E3A8A">👤 Humain</text>
+  <text x="453" y="102" text-anchor="middle" font-size="10" fill="#3B82F6">Demande initiale</text>
+
+  <!-- ↓ arrow 1→2 -->
+  <line x1="453" y1="114" x2="453" y2="161" stroke="#64748B" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="458" y="129" width="68" height="15" rx="3" fill="#F8FAFC"/>
+  <text x="462" y="140" font-size="9" fill="#94A3B8">spec brute</text>
+
+  <!-- NODE 2 · PRODUCT OWNER (spec) ─────────────── y=204 -->
+  <rect x="317" y="163" width="273" height="54" rx="10" fill="#D1FAE5" stroke="#059669" stroke-width="2" filter="url(#sh)"/>
+  <text x="453" y="186" text-anchor="middle" font-size="13" font-weight="700" fill="#064E3B">Product Owner</text>
+  <text x="453" y="204" text-anchor="middle" font-size="9.5" fill="#047857">Clarification itérative — Spec fonctionnelle</text>
+
+  <!-- ↓ arrow 2→3 -->
+  <line x1="453" y1="217" x2="453" y2="268" stroke="#64748B" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="458" y="234" width="72" height="15" rx="3" fill="#F8FAFC"/>
+  <text x="462" y="245" font-size="9" fill="#94A3B8">spec validée</text>
+
+  <!-- NODE 3 · TECH LEAD (strategy) ─────────────── y=321 -->
+  <rect x="317" y="280" width="273" height="54" rx="10" fill="#FEF3C7" stroke="#D97706" stroke-width="2" filter="url(#sh)"/>
+  <text x="453" y="303" text-anchor="middle" font-size="13" font-weight="700" fill="#78350F">Tech Lead</text>
+  <text x="453" y="321" text-anchor="middle" font-size="9.5" fill="#B45309">MODE 1 — Stratégie &amp; risques techniques</text>
+
+  <!-- ↓ arrow 3→4 -->
+  <line x1="453" y1="334" x2="453" y2="385" stroke="#64748B" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="458" y="351" width="80" height="15" rx="3" fill="#F8FAFC"/>
+  <text x="462" y="362" font-size="9" fill="#94A3B8">strategy doc</text>
+
+  <!-- NODE 4 · SENIOR ARCHITECT (delegation) ──────── y=438 -->
+  <rect x="317" y="397" width="273" height="54" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2" filter="url(#sh)"/>
+  <text x="453" y="420" text-anchor="middle" font-size="13" font-weight="700" fill="#3B0764">Architecte Senior</text>
+  <text x="453" y="438" text-anchor="middle" font-size="9.5" fill="#7C3AED">MODE 1 — Délégation des tâches</text>
+
+  <!-- ↓ arrow 4→5 -->
+  <line x1="453" y1="451" x2="453" y2="502" stroke="#64748B" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="458" y="468" width="76" height="15" rx="3" fill="#F8FAFC"/>
+  <text x="462" y="479" font-size="9" fill="#94A3B8">tâches dev</text>
+
+  <!-- NODE 5 · SENIOR DEVELOPER ───────────────────── y=555 -->
+  <rect x="317" y="514" width="273" height="54" rx="10" fill="#CCFBF1" stroke="#0D9488" stroke-width="2" filter="url(#sh)"/>
+  <text x="453" y="537" text-anchor="middle" font-size="13" font-weight="700" fill="#0F4C41">Développeur Senior</text>
+  <text x="453" y="555" text-anchor="middle" font-size="9.5" fill="#0D9488">Implémentation — Code + PR summary</text>
+
+  <!-- ↓ arrow 5→6 -->
+  <line x1="453" y1="568" x2="453" y2="619" stroke="#64748B" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="458" y="585" width="80" height="15" rx="3" fill="#F8FAFC"/>
+  <text x="462" y="596" font-size="9" fill="#94A3B8">output complet</text>
+
+  <!-- NODE 6 · QA ENGINEER ────────────────────────── y=672 -->
+  <rect x="317" y="631" width="273" height="54" rx="10" fill="#F3E8FF" stroke="#9333EA" stroke-width="2" filter="url(#sh)"/>
+  <text x="453" y="654" text-anchor="middle" font-size="13" font-weight="700" fill="#3B0764">QA Engineer</text>
+  <text x="453" y="672" text-anchor="middle" font-size="9.5" fill="#9333EA">Tests — Jest + Supertest · Couverture comportementale</text>
+
+  <!-- ↓ arrow 6→7 -->
+  <line x1="453" y1="685" x2="453" y2="736" stroke="#64748B" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="458" y="702" width="100" height="15" rx="3" fill="#F8FAFC"/>
+  <text x="462" y="713" font-size="9" fill="#94A3B8">approuvé + tests</text>
+
+  <!-- NODE 7 · SENIOR ARCHITECT (validation) ──────── y=789 -->
+  <rect x="317" y="748" width="273" height="54" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2" filter="url(#sh)"/>
+  <text x="453" y="771" text-anchor="middle" font-size="13" font-weight="700" fill="#3B0764">Architecte Senior</text>
+  <text x="453" y="789" text-anchor="middle" font-size="9.5" fill="#7C3AED">MODE 2 — Validation technique</text>
+
+  <!-- ↓ arrow 7→8 -->
+  <line x1="453" y1="802" x2="453" y2="853" stroke="#64748B" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="458" y="819" width="60" height="15" rx="3" fill="#F8FAFC"/>
+  <text x="462" y="830" font-size="9" fill="#94A3B8">approuvé</text>
+
+  <!-- NODE 8 · SECURITY ENGINEER ─────────────────── y=906 -->
+  <rect x="317" y="865" width="273" height="54" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2" filter="url(#sh)"/>
+  <text x="453" y="888" text-anchor="middle" font-size="13" font-weight="700" fill="#7F1D1D">Security Engineer</text>
+  <text x="453" y="906" text-anchor="middle" font-size="9.5" fill="#DC2626">OWASP Top 10 — Audit sécurité applicative</text>
+
+  <!-- ↓ arrow 8→9 -->
+  <line x1="453" y1="919" x2="453" y2="957" stroke="#64748B" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="458" y="929" width="60" height="15" rx="3" fill="#F8FAFC"/>
+  <text x="462" y="940" font-size="9" fill="#94A3B8">approuvé</text>
+
+  <!-- NODE 9 · TECH LEAD (go/no-go) ──────────────── y=1010 -->
+  <rect x="317" y="963" width="273" height="54" rx="10" fill="#FEF3C7" stroke="#D97706" stroke-width="2" filter="url(#sh)"/>
+  <text x="453" y="986" text-anchor="middle" font-size="13" font-weight="700" fill="#78350F">Tech Lead</text>
+  <text x="453" y="1004" text-anchor="middle" font-size="9.5" fill="#B45309">MODE 2 — Go / No-Go qualité globale</text>
+
+  <!-- ↓ GO arrow 9→10 -->
+  <line x1="453" y1="1017" x2="453" y2="1057" stroke="#16A34A" stroke-width="2" marker-end="url(#arr-ok)"/>
+  <rect x="433" y="1029" width="32" height="16" rx="4" fill="#DCFCE7" stroke="#16A34A" stroke-width="1"/>
+  <text x="449" y="1041" text-anchor="middle" font-size="9" font-weight="700" fill="#15803D">GO</text>
+
+  <!-- NODE 10 · PRODUCT OWNER (acceptance) ────────── y=1110 -->
+  <rect x="317" y="1063" width="273" height="54" rx="10" fill="#D1FAE5" stroke="#059669" stroke-width="2" filter="url(#sh)"/>
+  <text x="453" y="1086" text-anchor="middle" font-size="13" font-weight="700" fill="#064E3B">Product Owner</text>
+  <text x="453" y="1104" text-anchor="middle" font-size="9.5" fill="#047857">Rapport d'acceptance — Scénarios de test</text>
+
+  <!-- ↓ arrow 10→11 -->
+  <line x1="453" y1="1117" x2="453" y2="1165" stroke="#64748B" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="458" y="1132" width="100" height="15" rx="3" fill="#F8FAFC"/>
+  <text x="462" y="1143" font-size="9" fill="#94A3B8">rapport + package</text>
+
+  <!-- NODE 11 · HUMAN (approval) ─────────────────── y=1217 -->
+  <rect x="317" y="1190" width="273" height="54" rx="27" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5" filter="url(#sh)"/>
+  <text x="453" y="1213" text-anchor="middle" font-size="14" font-weight="700" fill="#1E3A8A">👤 Humain — Approbation</text>
+  <text x="453" y="1231" text-anchor="middle" font-size="10" fill="#3B82F6">4 options disponibles</text>
+
+  <!-- ============================================================ -->
+  <!-- FEEDBACK LOOPS (left side)                                   -->
+  <!-- ============================================================ -->
+
+  <!-- QA → Dev (max 3 cycles) -->
+  <path d="M317,672 C242,672 242,555 317,555" fill="none" stroke="#EA580C" stroke-width="1.8" stroke-dasharray="5,3" marker-end="url(#arr-fb)"/>
+  <rect x="182" y="596" width="56" height="34" rx="5" fill="#FFF7ED" stroke="#EA580C" stroke-width="1"/>
+  <text x="210" y="608" text-anchor="middle" font-size="8.5" font-weight="600" fill="#C2410C">REJETÉ</text>
+  <text x="210" y="621" text-anchor="middle" font-size="8" fill="#EA580C">max 3×</text>
+
+  <!-- Security → Dev (max 3 cycles, via QA + Arch) -->
+  <path d="M317,906 C170,906 170,555 317,555" fill="none" stroke="#EA580C" stroke-width="1.8" stroke-dasharray="5,3" marker-end="url(#arr-fb)"/>
+  <rect x="90" y="710" width="74" height="44" rx="5" fill="#FFF7ED" stroke="#EA580C" stroke-width="1"/>
+  <text x="127" y="723" text-anchor="middle" font-size="8.5" font-weight="600" fill="#C2410C">REJETÉ</text>
+  <text x="127" y="735" text-anchor="middle" font-size="8" fill="#EA580C">max 3×</text>
+  <text x="127" y="747" text-anchor="middle" font-size="8" fill="#EA580C">→ QA + Arch</text>
+
+  <!-- Tech Lead No-Go → targeted stage (right side) -->
+  <path d="M590,1010 C740,1010 740,672 590,672" fill="none" stroke="#DC2626" stroke-width="1.8" stroke-dasharray="5,3" marker-end="url(#arr-nogo)"/>
+  <rect x="745" y="820" width="88" height="44" rx="5" fill="#FEF2F2" stroke="#DC2626" stroke-width="1"/>
+  <text x="789" y="834" text-anchor="middle" font-size="8.5" font-weight="600" fill="#991B1B">NO-GO</text>
+  <text x="789" y="846" text-anchor="middle" font-size="8" fill="#DC2626">→ stage ciblé</text>
+  <text x="789" y="858" text-anchor="middle" font-size="8" fill="#DC2626">par le TL</text>
+
+  <!-- ============================================================ -->
+  <!-- APPROVAL BRANCHES                                            -->
+  <!-- ============================================================ -->
+
+  <!-- Stem from Human Approval -->
+  <line x1="453" y1="1244" x2="453" y2="1275" stroke="#64748B" stroke-width="1.5"/>
+  <!-- Horizontal rail -->
+  <line x1="130" y1="1275" x2="780" y2="1275" stroke="#64748B" stroke-width="1.5"/>
+  <!-- Vertical drops -->
+  <line x1="185" y1="1275" x2="185" y2="1305" stroke="#94A3B8" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="355" y1="1275" x2="355" y2="1305" stroke="#16A34A" stroke-width="1.5" marker-end="url(#arr-ok)"/>
+  <line x1="555" y1="1275" x2="555" y2="1305" stroke="#16A34A" stroke-width="1.5" marker-end="url(#arr-ok)"/>
+  <line x1="730" y1="1275" x2="730" y2="1305" stroke="#94A3B8" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- Option A: Cancel -->
+  <rect x="118" y="1307" width="134" height="44" rx="8" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.5"/>
+  <text x="185" y="1325" text-anchor="middle" font-size="11" font-weight="600" fill="#475569">✕ Annuler</text>
+  <text x="185" y="1341" text-anchor="middle" font-size="9" fill="#64748B">→ ANNULÉ</text>
+
+  <!-- Option B: Restart → Dev -->
+  <rect x="282" y="1307" width="146" height="44" rx="8" fill="#FFF7ED" stroke="#EA580C" stroke-width="1.5"/>
+  <text x="355" y="1325" text-anchor="middle" font-size="11" font-weight="600" fill="#C2410C">↺ Relancer cycle</text>
+  <text x="355" y="1341" text-anchor="middle" font-size="9" fill="#EA580C">→ Développeur Senior</text>
+  <!-- Restart arc going back to Dev -->
+  <path d="M282,1329 C110,1329 110,555 317,555" fill="none" stroke="#EA580C" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arr-fb)"/>
+
+  <!-- Option C: Accept + Doc → Doc Engineer -->
+  <rect x="476" y="1307" width="158" height="44" rx="8" fill="#ECFDF5" stroke="#16A34A" stroke-width="1.5"/>
+  <text x="555" y="1325" text-anchor="middle" font-size="11" font-weight="600" fill="#15803D">✓ Accepter + Doc</text>
+  <text x="555" y="1341" text-anchor="middle" font-size="9" fill="#059669">→ Documentation Engineer</text>
+  <!-- Down to Doc Engineer -->
+  <line x1="555" y1="1351" x2="555" y2="1383" stroke="#16A34A" stroke-width="1.5" marker-end="url(#arr-ok)"/>
+  <!-- Doc Engineer node -->
+  <rect x="420" y="1385" width="270" height="50" rx="10" fill="#E2E8F0" stroke="#475569" stroke-width="2" filter="url(#sh)"/>
+  <text x="555" y="1406" text-anchor="middle" font-size="12" font-weight="700" fill="#1E293B">Documentation Engineer</text>
+  <text x="555" y="1422" text-anchor="middle" font-size="9" fill="#475569">CLAUDE.md + docs/ — Conflits → humain</text>
+  <line x1="555" y1="1435" x2="555" y2="1455" stroke="#16A34A" stroke-width="1.5" marker-end="url(#arr-ok)"/>
+  <rect x="490" y="1457" width="130" height="26" rx="13" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.5"/>
+  <text x="555" y="1474" text-anchor="middle" font-size="10" font-weight="700" fill="#15803D">✓ FERMÉ</text>
+
+  <!-- Option D: Accept (simple) -->
+  <rect x="663" y="1307" width="134" height="44" rx="8" fill="#ECFDF5" stroke="#16A34A" stroke-width="1.5"/>
+  <text x="730" y="1325" text-anchor="middle" font-size="11" font-weight="600" fill="#15803D">✓ Accepter</text>
+  <text x="730" y="1341" text-anchor="middle" font-size="9" fill="#059669">→ FERMÉ</text>
+
+  <!-- ============================================================ -->
+  <!-- LEGEND                                                       -->
+  <!-- ============================================================ -->
+  <rect x="18" y="1495" width="884" height="18" rx="5" fill="none"/>
+
+  <!-- Legend row -->
+  <!-- Arrow types -->
+  <line x1="28" y1="1506" x2="62" y2="1506" stroke="#64748B" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="67" y="1510" font-size="9" fill="#475569">Flux principal</text>
+
+  <line x1="165" y1="1506" x2="199" y2="1506" stroke="#EA580C" stroke-width="1.5" stroke-dasharray="4,2" marker-end="url(#arr-fb)"/>
+  <text x="204" y="1510" font-size="9" fill="#475569">Boucle correction</text>
+
+  <line x1="320" y1="1506" x2="354" y2="1506" stroke="#DC2626" stroke-width="1.5" stroke-dasharray="4,2" marker-end="url(#arr-nogo)"/>
+  <text x="359" y="1510" font-size="9" fill="#475569">No-Go (Tech Lead)</text>
+
+  <line x1="480" y1="1506" x2="514" y2="1506" stroke="#16A34A" stroke-width="2" marker-end="url(#arr-ok)"/>
+  <text x="519" y="1510" font-size="9" fill="#475569">Approuvé / GO</text>
+
+  <line x1="630" y1="1506" x2="664" y2="1506" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="3,2"/>
+  <text x="669" y="1510" font-size="9" fill="#475569">Connexion Orchestrateur</text>
+
+</svg>
