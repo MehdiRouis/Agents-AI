@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(claude-api)",
+      "Bash(xargs ls -la)",
+      "Bash(grep -rn \"availableSeats.*increment\\\\|availableSeats.*\\\\$\\\\|availableSeats < 0\\\\|CHECK.*availableSeats\" /Users/esska/Documents/Dev/Agents/bookmyevent-api/)",
+      "Bash(node -e 'const b = require\\('\\\\''bcrypt'\\\\''\\); b.compare\\('\\\\''test'\\\\'', '\\\\''$2b$12$invalidhashusedfortimingsafety000000000000000000000000000'\\\\''\\).then\\(r => console.log\\('\\\\''valid bcrypt hash?'\\\\'', r\\)\\).catch\\(e => console.log\\('\\\\''INVALID hash - throws:'\\\\'', e.message\\)\\);')",
+      "Bash(npm install *)",
+      "Bash(npx tsc *)",
+      "Bash(npx jest *)",
+      "Bash(cat jest.config.ts)",
+      "Bash(cat jest.config.js)",
+      "Bash(npm test *)"
+    ]
+  }
+}
